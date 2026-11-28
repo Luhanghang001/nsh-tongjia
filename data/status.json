@@ -1,7 +1,7 @@
 {
   "source": "7881",
-  "fetchedAt": "2026-11-28T19:05:05.137Z",
-  "bucketStr": "2026-11-29 03",
+  "fetchedAt": "2026-11-28T20:05:05.170Z",
+  "bucketStr": "2026-11-29 04",
   "ok": 9,
   "failed": 0,
   "noData": 0,
@@ -65,10 +65,10 @@
     {
       "server": "自在门",
       "status": "ok",
-      "listings": 35,
-      "price": 5.1296,
+      "listings": 34,
+      "price": 5.1172,
       "minPrice": 5.0625,
-      "stockWan": 9099.1
+      "stockWan": 9216.6
     },
     {
       "server": "女儿国",
@@ -79,6 +79,6 @@
       "stockWan": 807
     }
   ],
-  "totalListings": 258,
+  "totalListings": 257,
   "skippedListings": 4
 }
