@@ -1,7 +1,7 @@
 {
   "source": "7881",
-  "fetchedAt": "2026-11-28T20:05:05.170Z",
-  "bucketStr": "2026-11-29 04",
+  "fetchedAt": "2026-11-28T21:05:04.811Z",
+  "bucketStr": "2026-11-29 05",
   "ok": 9,
   "failed": 0,
   "noData": 0,
@@ -39,14 +39,6 @@
       "stockWan": 149474.1
     },
     {
-      "server": "白帝城",
-      "status": "ok",
-      "listings": 10,
-      "price": 4.6287,
-      "minPrice": 4.59,
-      "stockWan": 20096.16
-    },
-    {
       "server": "水帘洞",
       "status": "ok",
       "listings": 17,
@@ -63,12 +55,20 @@
       "stockWan": 8323
     },
     {
+      "server": "白帝城",
+      "status": "ok",
+      "listings": 9,
+      "price": 4.633,
+      "minPrice": 4.633,
+      "stockWan": 19996.16
+    },
+    {
       "server": "自在门",
       "status": "ok",
       "listings": 34,
-      "price": 5.1172,
-      "minPrice": 5.0625,
-      "stockWan": 9216.6
+      "price": 5.1232,
+      "minPrice": 5.0745,
+      "stockWan": 10501.6
     },
     {
       "server": "女儿国",
@@ -79,6 +79,6 @@
       "stockWan": 807
     }
   ],
-  "totalListings": 257,
+  "totalListings": 256,
   "skippedListings": 4
 }
