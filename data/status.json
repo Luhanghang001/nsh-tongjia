@@ -1,50 +1,50 @@
 {
   "source": "7881",
-  "fetchedAt": "2026-11-29T08:05:04.863Z",
-  "bucketStr": "2026-11-29 16",
+  "fetchedAt": "2026-11-29T09:05:05.083Z",
+  "bucketStr": "2026-11-29 17",
   "ok": 9,
   "failed": 0,
   "noData": 0,
   "servers": [
     {
+      "server": "云樱岛",
+      "status": "ok",
+      "listings": 27,
+      "price": 4.5484,
+      "minPrice": 4.4167,
+      "stockWan": 29957
+    },
+    {
       "server": "花果山",
       "status": "ok",
       "listings": 64,
-      "price": 4.5014,
-      "minPrice": 4.4,
-      "stockWan": 199825.1
-    },
-    {
-      "server": "三清山",
-      "status": "ok",
-      "listings": 79,
-      "price": 4.5131,
-      "minPrice": 4.4971,
-      "stockWan": 127069.97
-    },
-    {
-      "server": "昆仑虚",
-      "status": "ok",
-      "listings": 54,
-      "price": 4.5,
-      "minPrice": 4.5,
-      "stockWan": 47053.4
+      "price": 4.4956,
+      "minPrice": 4.4467,
+      "stockWan": 199938.1
     },
     {
       "server": "水帘洞",
       "status": "ok",
-      "listings": 29,
-      "price": 4.5495,
-      "minPrice": 4.5,
-      "stockWan": 89402.4
+      "listings": 30,
+      "price": 4.5435,
+      "minPrice": 4.45,
+      "stockWan": 89442.4
     },
     {
-      "server": "云樱岛",
+      "server": "昆仑虚",
       "status": "ok",
-      "listings": 26,
-      "price": 4.55,
-      "minPrice": 4.55,
-      "stockWan": 29945
+      "listings": 55,
+      "price": 4.499,
+      "minPrice": 4.45,
+      "stockWan": 47073.4
+    },
+    {
+      "server": "三清山",
+      "status": "ok",
+      "listings": 81,
+      "price": 4.4989,
+      "minPrice": 4.49,
+      "stockWan": 127399.97
     },
     {
       "server": "女儿国",
@@ -73,12 +73,12 @@
     {
       "server": "自在门",
       "status": "ok",
-      "listings": 34,
-      "price": 5.1657,
-      "minPrice": 5.0485,
-      "stockWan": 6600.6
+      "listings": 35,
+      "price": 5.1736,
+      "minPrice": 4.8936,
+      "stockWan": 6788.3
     }
   ],
-  "totalListings": 350,
+  "totalListings": 356,
   "skippedListings": 4
 }
