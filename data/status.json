@@ -1,42 +1,26 @@
 {
   "source": "7881",
-  "fetchedAt": "2026-11-29T11:05:05.162Z",
-  "bucketStr": "2026-11-29 19",
+  "fetchedAt": "2026-11-29T12:05:05.091Z",
+  "bucketStr": "2026-11-29 20",
   "ok": 9,
   "failed": 0,
   "noData": 0,
   "servers": [
     {
-      "server": "云樱岛",
+      "server": "花果山",
       "status": "ok",
-      "listings": 32,
-      "price": 4.5463,
-      "minPrice": 4.2727,
-      "stockWan": 53568
-    },
-    {
-      "server": "女儿国",
-      "status": "ok",
-      "listings": 19,
-      "price": 4.5788,
-      "minPrice": 4.3056,
-      "stockWan": 43769
+      "listings": 68,
+      "price": 4.4875,
+      "minPrice": 4.4324,
+      "stockWan": 232350.1
     },
     {
       "server": "昆仑虚",
       "status": "ok",
-      "listings": 59,
-      "price": 4.4674,
-      "minPrice": 4.4175,
-      "stockWan": 51873.4
-    },
-    {
-      "server": "花果山",
-      "status": "ok",
-      "listings": 68,
-      "price": 4.5065,
-      "minPrice": 4.4467,
-      "stockWan": 232260.1
+      "listings": 58,
+      "price": 4.468,
+      "minPrice": 4.4667,
+      "stockWan": 51925.4
     },
     {
       "server": "三清山",
@@ -47,12 +31,28 @@
       "stockWan": 128299.97
     },
     {
+      "server": "云樱岛",
+      "status": "ok",
+      "listings": 31,
+      "price": 4.5494,
+      "minPrice": 4.5,
+      "stockWan": 53557
+    },
+    {
       "server": "水帘洞",
       "status": "ok",
       "listings": 28,
       "price": 4.599,
       "minPrice": 4.599,
       "stockWan": 88902.4
+    },
+    {
+      "server": "女儿国",
+      "status": "ok",
+      "listings": 18,
+      "price": 4.6,
+      "minPrice": 4.6,
+      "stockWan": 43697
     },
     {
       "server": "桃花坞",
@@ -74,11 +74,11 @@
       "server": "自在门",
       "status": "ok",
       "listings": 42,
-      "price": 5.1498,
-      "minPrice": 5.1,
-      "stockWan": 7721.4
+      "price": 5.1448,
+      "minPrice": 5.1385,
+      "stockWan": 7941.4
     }
   ],
-  "totalListings": 376,
+  "totalListings": 373,
   "skippedListings": 4
 }
