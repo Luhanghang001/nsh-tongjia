@@ -1,58 +1,58 @@
 {
   "source": "7881",
-  "fetchedAt": "2026-11-29T13:05:05.101Z",
-  "bucketStr": "2026-11-29 21",
+  "fetchedAt": "2026-11-29T14:05:05.263Z",
+  "bucketStr": "2026-11-29 22",
   "ok": 9,
   "failed": 0,
   "noData": 0,
   "servers": [
     {
+      "server": "水帘洞",
+      "status": "ok",
+      "listings": 29,
+      "price": 4.5871,
+      "minPrice": 4.4,
+      "stockWan": 88962.4
+    },
+    {
       "server": "花果山",
       "status": "ok",
       "listings": 66,
-      "price": 4.4878,
-      "minPrice": 4.4324,
-      "stockWan": 232387.1
+      "price": 4.5062,
+      "minPrice": 4.4313,
+      "stockWan": 232007.1
     },
     {
       "server": "三清山",
       "status": "ok",
       "listings": 83,
-      "price": 4.4705,
-      "minPrice": 4.4444,
-      "stockWan": 129396.77
+      "price": 4.4685,
+      "minPrice": 4.4322,
+      "stockWan": 129486.77
     },
     {
       "server": "昆仑虚",
       "status": "ok",
       "listings": 58,
-      "price": 4.468,
-      "minPrice": 4.4667,
-      "stockWan": 50125.4
+      "price": 4.4666,
+      "minPrice": 4.4343,
+      "stockWan": 48355.4
     },
     {
       "server": "云樱岛",
       "status": "ok",
-      "listings": 30,
+      "listings": 31,
       "price": 4.55,
-      "minPrice": 4.55,
-      "stockWan": 53545
-    },
-    {
-      "server": "水帘洞",
-      "status": "ok",
-      "listings": 28,
-      "price": 4.599,
-      "minPrice": 4.599,
-      "stockWan": 88902.4
+      "minPrice": 4.5498,
+      "stockWan": 53607.79
     },
     {
       "server": "女儿国",
       "status": "ok",
-      "listings": 18,
+      "listings": 17,
       "price": 4.6,
       "minPrice": 4.6,
-      "stockWan": 43697
+      "stockWan": 43597
     },
     {
       "server": "桃花坞",
@@ -73,12 +73,12 @@
     {
       "server": "自在门",
       "status": "ok",
-      "listings": 41,
-      "price": 5.1426,
-      "minPrice": 5.09,
-      "stockWan": 7829.6
+      "listings": 39,
+      "price": 5.1402,
+      "minPrice": 5.1287,
+      "stockWan": 7732.4
     }
   ],
-  "totalListings": 370,
+  "totalListings": 369,
   "skippedListings": 4
 }
