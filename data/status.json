@@ -1,84 +1,84 @@
 {
   "source": "7881",
-  "fetchedAt": "2026-11-29T01:05:05.335Z",
-  "bucketStr": "2026-11-29 09",
+  "fetchedAt": "2026-11-29T02:05:04.912Z",
+  "bucketStr": "2026-11-29 10",
   "ok": 9,
   "failed": 0,
   "noData": 0,
   "servers": [
     {
+      "server": "水帘洞",
+      "status": "ok",
+      "listings": 27,
+      "price": 4.5974,
+      "minPrice": 4.4724,
+      "stockWan": 86885.1
+    },
+    {
       "server": "昆仑虚",
       "status": "ok",
-      "listings": 54,
-      "price": 4.503,
-      "minPrice": 4.5,
-      "stockWan": 45443.4
+      "listings": 56,
+      "price": 4.5019,
+      "minPrice": 4.474,
+      "stockWan": 45483.4
     },
     {
       "server": "三清山",
       "status": "ok",
-      "listings": 71,
-      "price": 4.5095,
-      "minPrice": 4.5065,
-      "stockWan": 105193.3
+      "listings": 78,
+      "price": 4.5067,
+      "minPrice": 4.475,
+      "stockWan": 125233.3
     },
     {
       "server": "花果山",
       "status": "ok",
-      "listings": 48,
-      "price": 4.5787,
-      "minPrice": 4.5273,
-      "stockWan": 156422.1
+      "listings": 56,
+      "price": 4.5811,
+      "minPrice": 4.498,
+      "stockWan": 196192.1
     },
     {
       "server": "云樱岛",
       "status": "ok",
-      "listings": 20,
+      "listings": 26,
       "price": 4.5492,
       "minPrice": 4.5444,
-      "stockWan": 9095
-    },
-    {
-      "server": "水帘洞",
-      "status": "ok",
-      "listings": 20,
-      "price": 4.599,
-      "minPrice": 4.599,
-      "stockWan": 48172.4
+      "stockWan": 28095
     },
     {
       "server": "女儿国",
       "status": "ok",
-      "listings": 11,
+      "listings": 17,
       "price": 4.6,
       "minPrice": 4.6,
-      "stockWan": 3097
+      "stockWan": 41797
     },
     {
       "server": "桃花坞",
       "status": "ok",
-      "listings": 16,
+      "listings": 22,
       "price": 4.633,
       "minPrice": 4.633,
-      "stockWan": 9903
+      "stockWan": 29903
     },
     {
       "server": "白帝城",
       "status": "ok",
-      "listings": 12,
+      "listings": 18,
       "price": 4.633,
       "minPrice": 4.633,
-      "stockWan": 21596.16
+      "stockWan": 41196.16
     },
     {
       "server": "自在门",
       "status": "ok",
-      "listings": 40,
-      "price": 5.1206,
+      "listings": 41,
+      "price": 5.1172,
       "minPrice": 5.0745,
-      "stockWan": 11099.6
+      "stockWan": 11127.4
     }
   ],
-  "totalListings": 296,
+  "totalListings": 345,
   "skippedListings": 4
 }
