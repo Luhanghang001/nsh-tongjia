@@ -1,7 +1,7 @@
 {
   "source": "7881",
-  "fetchedAt": "2026-11-30T17:05:07.851Z",
-  "bucketStr": "2026-12-01 01",
+  "fetchedAt": "2026-11-30T18:05:08.597Z",
+  "bucketStr": "2026-12-01 02",
   "ok": 9,
   "failed": 0,
   "noData": 0,
@@ -10,9 +10,17 @@
       "server": "昆仑虚",
       "status": "ok",
       "listings": 54,
-      "price": 4.4298,
-      "minPrice": 4.2,
+      "price": 4.4304,
+      "minPrice": 4.25,
       "stockWan": 65212.4
+    },
+    {
+      "server": "三清山",
+      "status": "ok",
+      "listings": 78,
+      "price": 4.2898,
+      "minPrice": 4.2523,
+      "stockWan": 146496.77
     },
     {
       "server": "桃花坞",
@@ -21,14 +29,6 @@
       "price": 4.6175,
       "minPrice": 4.2551,
       "stockWan": 37364
-    },
-    {
-      "server": "三清山",
-      "status": "ok",
-      "listings": 78,
-      "price": 4.2931,
-      "minPrice": 4.27,
-      "stockWan": 146496.77
     },
     {
       "server": "花果山",
@@ -74,9 +74,9 @@
       "server": "自在门",
       "status": "ok",
       "listings": 26,
-      "price": 5.1531,
-      "minPrice": 5.1185,
-      "stockWan": 6384.6
+      "price": 5.1546,
+      "minPrice": 5.1157,
+      "stockWan": 6359.6
     }
   ],
   "totalListings": 312,
