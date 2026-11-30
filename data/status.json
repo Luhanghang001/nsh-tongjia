@@ -1,84 +1,84 @@
 {
   "source": "7881",
-  "fetchedAt": "2026-11-30T15:05:12.141Z",
-  "bucketStr": "2026-11-30 23",
+  "fetchedAt": "2026-11-30T16:05:12.226Z",
+  "bucketStr": "2026-12-01 00",
   "ok": 9,
   "failed": 0,
   "noData": 0,
   "servers": [
     {
-      "server": "花果山",
-      "status": "ok",
-      "listings": 74,
-      "price": 4.3426,
-      "minPrice": 4.2481,
-      "stockWan": 260251.1
-    },
-    {
       "server": "昆仑虚",
       "status": "ok",
-      "listings": 59,
-      "price": 4.3923,
-      "minPrice": 4.249,
-      "stockWan": 63433.4
-    },
-    {
-      "server": "桃花坞",
-      "status": "ok",
-      "listings": 28,
-      "price": 4.6175,
-      "minPrice": 4.2551,
-      "stockWan": 58944
-    },
-    {
-      "server": "云樱岛",
-      "status": "ok",
-      "listings": 35,
-      "price": 4.5674,
-      "minPrice": 4.2551,
-      "stockWan": 79210.6
+      "listings": 60,
+      "price": 4.2699,
+      "minPrice": 4.2,
+      "stockWan": 65954.4
     },
     {
       "server": "三清山",
       "status": "ok",
-      "listings": 90,
-      "price": 4.3557,
-      "minPrice": 4.3368,
-      "stockWan": 170105.97
+      "listings": 83,
+      "price": 4.2898,
+      "minPrice": 4.2,
+      "stockWan": 148084.77
     },
     {
-      "server": "女儿国",
+      "server": "云樱岛",
       "status": "ok",
-      "listings": 22,
-      "price": 4.563,
-      "minPrice": 4.4549,
-      "stockWan": 70852
-    },
-    {
-      "server": "水帘洞",
-      "status": "ok",
-      "listings": 34,
-      "price": 4.5,
-      "minPrice": 4.5,
-      "stockWan": 117392.4
+      "listings": 25,
+      "price": 4.5632,
+      "minPrice": 4.2263,
+      "stockWan": 57610.6
     },
     {
       "server": "白帝城",
       "status": "ok",
-      "listings": 23,
-      "price": 4.633,
-      "minPrice": 4.633,
-      "stockWan": 70096.16
+      "listings": 15,
+      "price": 4.5516,
+      "minPrice": 4.2379,
+      "stockWan": 49102.16
+    },
+    {
+      "server": "花果山",
+      "status": "ok",
+      "listings": 62,
+      "price": 4.3426,
+      "minPrice": 4.2481,
+      "stockWan": 214608.1
+    },
+    {
+      "server": "桃花坞",
+      "status": "ok",
+      "listings": 19,
+      "price": 4.6175,
+      "minPrice": 4.2551,
+      "stockWan": 37364
+    },
+    {
+      "server": "水帘洞",
+      "status": "ok",
+      "listings": 25,
+      "price": 4.5,
+      "minPrice": 4.5,
+      "stockWan": 76602.4
+    },
+    {
+      "server": "女儿国",
+      "status": "ok",
+      "listings": 11,
+      "price": 4.728,
+      "minPrice": 4.728,
+      "stockWan": 29707
     },
     {
       "server": "自在门",
       "status": "ok",
-      "listings": 31,
-      "price": 5.1321,
-      "minPrice": 5.0921,
-      "stockWan": 6928.6
+      "listings": 26,
+      "price": 5.1629,
+      "minPrice": 5.0455,
+      "stockWan": 6259.6
     }
   ],
-  "totalListings": 400,
+  "totalListings": 330,
   "skippedListings": 4
 }
