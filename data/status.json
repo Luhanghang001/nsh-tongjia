@@ -1,7 +1,7 @@
 {
   "source": "7881",
-  "fetchedAt": "2026-11-30T02:05:05.215Z",
-  "bucketStr": "2026-11-30 10",
+  "fetchedAt": "2026-11-30T03:05:57.145Z",
+  "bucketStr": "2026-11-30 11",
   "ok": 9,
   "failed": 0,
   "noData": 0,
@@ -9,50 +9,50 @@
     {
       "server": "水帘洞",
       "status": "ok",
-      "listings": 44,
-      "price": 4.4929,
+      "listings": 45,
+      "price": 4.4873,
       "minPrice": 4.2667,
-      "stockWan": 92659.9
-    },
-    {
-      "server": "花果山",
-      "status": "ok",
-      "listings": 70,
-      "price": 4.4988,
-      "minPrice": 4.45,
-      "stockWan": 201241.1
+      "stockWan": 92759.9
     },
     {
       "server": "三清山",
       "status": "ok",
-      "listings": 91,
-      "price": 4.4749,
-      "minPrice": 4.4591,
-      "stockWan": 127691.97
+      "listings": 93,
+      "price": 4.4714,
+      "minPrice": 4.4491,
+      "stockWan": 127831.97
     },
     {
       "server": "昆仑虚",
       "status": "ok",
-      "listings": 51,
-      "price": 4.468,
-      "minPrice": 4.4667,
-      "stockWan": 43025.4
-    },
-    {
-      "server": "云樱岛",
-      "status": "ok",
-      "listings": 37,
-      "price": 4.535,
-      "minPrice": 4.5,
-      "stockWan": 31565
+      "listings": 55,
+      "price": 4.4668,
+      "minPrice": 4.45,
+      "stockWan": 47765.4
     },
     {
       "server": "女儿国",
       "status": "ok",
-      "listings": 29,
-      "price": 4.6,
-      "minPrice": 4.6,
-      "stockWan": 45897
+      "listings": 30,
+      "price": 4.563,
+      "minPrice": 4.4549,
+      "stockWan": 46152
+    },
+    {
+      "server": "花果山",
+      "status": "ok",
+      "listings": 75,
+      "price": 4.4973,
+      "minPrice": 4.46,
+      "stockWan": 233591.1
+    },
+    {
+      "server": "云樱岛",
+      "status": "ok",
+      "listings": 41,
+      "price": 4.535,
+      "minPrice": 4.5,
+      "stockWan": 55165
     },
     {
       "server": "桃花坞",
@@ -73,12 +73,12 @@
     {
       "server": "自在门",
       "status": "ok",
-      "listings": 30,
-      "price": 5.1591,
-      "minPrice": 5.0999,
-      "stockWan": 6857.6
+      "listings": 33,
+      "price": 5.1244,
+      "minPrice": 5.0989,
+      "stockWan": 7331.6
     }
   ],
-  "totalListings": 420,
+  "totalListings": 440,
   "skippedListings": 4
 }
