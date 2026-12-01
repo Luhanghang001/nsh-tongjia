@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T05:01:37.063Z",
-  "ok": 6,
+  "fetchedAt": "2026-12-01T05:05:57.852Z",
+  "ok": 7,
   "failed": 0,
   "noData": 2,
   "servers": [
@@ -46,6 +46,12 @@
     },
     {
       "server": "昆仑虚",
+      "status": "ok",
+      "count": 24,
+      "latestBucket": "2026-12-01 12"
+    },
+    {
+      "server": "自在门",
       "status": "ok",
       "count": 24,
       "latestBucket": "2026-12-01 12"

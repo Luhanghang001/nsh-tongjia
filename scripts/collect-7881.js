@@ -2,6 +2,8 @@
 // 数据来源：search.7881.com 列表页自己发出的 goods-service-api/api/goods/list 接口（请求带 lb-sign 签名，
 // 所以用浏览器打开列表页并截获返回，不直接拼 HTTP 请求）。
 // 2026-11-20 至 2026-12-01 曾替代千岛做定时采集；2026-12-01 起定时切回千岛（collect.js），本脚本改手动备用。
+// 2026-12-01 加 CI 守卫：GitHub Actions 里直接退出（7881 只认家庭宽带 IP，CI 机房出口连不上，
+// 跑了必失败还一直报红）；push 触发的工作流因此只剩 npm test 在跑。本脚本只在本机手动跑。
 //
 // 口径：7881 只有卖家挂单，没有成交记录。
 //   rmb_per_wan     = 在该服从最便宜的挂单买起，买满 1000 万铜的平均单价（元/万铜）；该服挂单不足 1000 万铜时用全部挂单
@@ -144,6 +146,12 @@ async function fetchAllListings(page) {
 }
 
 async function main() {
+  // GitHub Actions 里不跑 7881 采集：7881 只认家庭宽带 IP，CI 机房出口连不上，跑了必失败。
+  // push 触发的工作流因此只剩 npm test 在跑；本脚本只在本机手动跑。
+  if (process.env.GITHUB_ACTIONS) {
+    console.log('[跳过] GitHub Actions 环境不跑 7881 采集（7881 只认家庭宽带 IP）；CI 只跑测试。');
+    return;
+  }
   const fetched = new Date();
   const fetchedAt = fetched.toISOString();
   const { bucketStr, bucketTimestamp } = beijingHour(fetched);

@@ -30,6 +30,7 @@ const SERVERS = [
   { name: '花果山', specId: '3146578' },
   { name: '女儿国', specId: '3712269' },
   { name: '昆仑虚', specId: '3865477' }, // 千岛下拉项显示为「昆仑虚（9.25开启）」，按包含匹配可选中
+  { name: '自在门', specId: '4050367' }, // 2026-12-01 补：9 个服里之前漏了自在门（级联接口实测）
 ];
 
 const CSV_PATH = path.join(__dirname, '..', 'data', 'tongjia.csv');
