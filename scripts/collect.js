@@ -1,6 +1,7 @@
 // 采集逆水寒(黄金畅玩服铜币) 各服铜价逐时数据
 // 数据来源: qiandao.com 前端页面网络请求 get-price-line (需要浏览器环境, 因为请求带签名)
 // 输出: data/tongjia.csv (server, spec_id, bucket_timestamp, bucket_str, rmb_per_wan, trading_volume, fetched_at)
+// 2026-12-01 起恢复为定时采集源（7881 在 11-20 至 12-01 期间曾替补）；7881 脚本改手动备用。
 
 const fs = require('fs');
 const path = require('path');
@@ -8,6 +9,10 @@ const { chromium } = require('playwright');
 const INTERACTIVE = process.argv.includes('--interactive');
 const HEADED = INTERACTIVE || process.argv.includes('--headed');
 const PROFILE = process.env.TONGJIA_PROFILE;
+// 千岛对 HeadlessChrome UA 返回 405，改发普通 Chrome UA（2026-12-01 实测：只换 UA，405 变 200）。
+const CHROME_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36';
+// 可选代理：设 TONGJIA_PROXY=http://127.0.0.1:7890 让浏览器走代理（云主机经 mihomo 隧道定时采集时用）。
+const PROXY = process.env.TONGJIA_PROXY || '';
 const WAIT_MS = INTERACTIVE ? 10 * 60 * 1000 : 45000;
 const VERIFY_MESSAGE = '千岛要求人工访问验证。请运行 npm run collect:interactive，在打开的浏览器中手动完成验证。';
 const attemptedVerification = new WeakSet();
@@ -164,10 +169,12 @@ async function saveDebug(page, tag) {
 async function main() {
   // 持久会话只留在本机。人工验证结果不上传到 GitHub。
   const profile = PROFILE || (INTERACTIVE ? path.join(__dirname, '..', '.browser-profile') : null);
+  const launchOpts = { headless: !HEADED, channel: 'chromium' };
+  if (PROXY) launchOpts.proxy = { server: PROXY };
   const browser = profile
-    ? await chromium.launchPersistentContext(profile, { headless: !HEADED, channel: 'chromium', locale: 'zh-CN', args: process.platform === 'win32' && !INTERACTIVE ? ['--start-minimized'] : [] })
-    : await chromium.launch({ headless: !HEADED, channel: 'chromium' });
-  const page = profile ? await browser.newPage() : await browser.newPage({ locale: 'zh-CN' });
+    ? await chromium.launchPersistentContext(profile, { ...launchOpts, locale: 'zh-CN', userAgent: CHROME_UA, args: process.platform === 'win32' && !INTERACTIVE ? ['--start-minimized'] : [] })
+    : await chromium.launch(launchOpts);
+  const page = profile ? await browser.newPage() : await browser.newPage({ locale: 'zh-CN', userAgent: CHROME_UA });
   page.setDefaultTimeout(WAIT_MS);
   page.on('requestfailed', req => {
     const url = new URL(req.url());
