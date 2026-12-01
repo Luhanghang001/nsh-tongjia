@@ -1,84 +1,54 @@
 {
-  "source": "7881",
-  "fetchedAt": "2026-12-01T04:05:07.142Z",
-  "bucketStr": "2026-12-01 12",
-  "ok": 9,
+  "fetchedAt": "2026-12-01T04:58:14.355Z",
+  "ok": 6,
   "failed": 0,
-  "noData": 0,
+  "noData": 2,
   "servers": [
-    {
-      "server": "昆仑虚",
-      "status": "ok",
-      "listings": 63,
-      "price": 4.369,
-      "minPrice": 4.2,
-      "stockWan": 62179.4
-    },
-    {
-      "server": "花果山",
-      "status": "ok",
-      "listings": 84,
-      "price": 4.371,
-      "minPrice": 4.244,
-      "stockWan": 261647.1
-    },
-    {
-      "server": "水帘洞",
-      "status": "ok",
-      "listings": 48,
-      "price": 4.377,
-      "minPrice": 4.245,
-      "stockWan": 121612.4
-    },
     {
       "server": "三清山",
       "status": "ok",
-      "listings": 100,
-      "price": 4.4003,
-      "minPrice": 4.3898,
-      "stockWan": 171281.1
-    },
-    {
-      "server": "女儿国",
-      "status": "ok",
-      "listings": 34,
-      "price": 4.563,
-      "minPrice": 4.4549,
-      "stockWan": 73152
+      "count": 24,
+      "latestBucket": "2026-12-01 11"
     },
     {
       "server": "云樱岛",
       "status": "ok",
-      "listings": 44,
-      "price": 4.599,
-      "minPrice": 4.599,
-      "stockWan": 81165
+      "count": 24,
+      "latestBucket": "2026-12-01 11"
     },
     {
       "server": "桃花坞",
+      "status": "no_data",
+      "error": "接口返回空价格列表；保留历史数据，不标记为采集成功"
+    },
+    {
+      "server": "水帘洞",
       "status": "ok",
-      "listings": 38,
-      "price": 4.633,
-      "minPrice": 4.633,
-      "stockWan": 61003
+      "count": 24,
+      "latestBucket": "2026-12-01 11"
     },
     {
       "server": "白帝城",
-      "status": "ok",
-      "listings": 34,
-      "price": 4.633,
-      "minPrice": 4.633,
-      "stockWan": 72296.16
+      "status": "no_data",
+      "error": "接口返回空价格列表；保留历史数据，不标记为采集成功"
     },
     {
-      "server": "自在门",
+      "server": "花果山",
       "status": "ok",
-      "listings": 23,
-      "price": 5.1856,
-      "minPrice": 5.15,
-      "stockWan": 6472.6
+      "count": 24,
+      "latestBucket": "2026-12-01 11"
+    },
+    {
+      "server": "女儿国",
+      "status": "ok",
+      "count": 24,
+      "latestBucket": "2026-12-01 11"
+    },
+    {
+      "server": "昆仑虚",
+      "status": "ok",
+      "count": 24,
+      "latestBucket": "2026-12-01 11"
     }
-  ],
-  "totalListings": 472,
-  "skippedListings": 4
+  ]
 }
