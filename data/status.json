@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T14:24:23.864Z",
+  "fetchedAt": "2026-12-02T15:23:56.674Z",
   "ok": 6,
   "failed": 0,
   "noData": 3,
@@ -8,12 +8,13 @@
       "server": "三清山",
       "status": "ok",
       "count": 24,
-      "latestBucket": "2026-12-02 21"
+      "latestBucket": "2026-12-02 22"
     },
     {
       "server": "云樱岛",
-      "status": "no_data",
-      "error": "接口返回空价格列表；保留历史数据，不标记为采集成功"
+      "status": "ok",
+      "count": 24,
+      "latestBucket": "2026-12-02 22"
     },
     {
       "server": "桃花坞",
@@ -24,7 +25,7 @@
       "server": "水帘洞",
       "status": "ok",
       "count": 24,
-      "latestBucket": "2026-12-02 21"
+      "latestBucket": "2026-12-02 22"
     },
     {
       "server": "白帝城",
@@ -35,25 +36,24 @@
       "server": "花果山",
       "status": "ok",
       "count": 24,
-      "latestBucket": "2026-12-02 21"
+      "latestBucket": "2026-12-02 22"
     },
     {
       "server": "女儿国",
-      "status": "ok",
-      "count": 24,
-      "latestBucket": "2026-12-02 21"
+      "status": "no_data",
+      "error": "接口返回空价格列表；保留历史数据，不标记为采集成功"
     },
     {
       "server": "昆仑虚",
       "status": "ok",
       "count": 24,
-      "latestBucket": "2026-12-02 21"
+      "latestBucket": "2026-12-02 22"
     },
     {
       "server": "自在门",
       "status": "ok",
       "count": 24,
-      "latestBucket": "2026-12-02 21"
+      "latestBucket": "2026-12-02 22"
     }
   ]
 }
