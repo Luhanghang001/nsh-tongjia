@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T10:24:21.486Z",
+  "fetchedAt": "2026-12-04T11:22:58.719Z",
   "ok": 5,
   "failed": 0,
   "noData": 4,
@@ -8,7 +8,7 @@
       "server": "三清山",
       "status": "ok",
       "count": 24,
-      "latestBucket": "2026-12-04 17"
+      "latestBucket": "2026-12-04 18"
     },
     {
       "server": "云樱岛",
@@ -24,7 +24,7 @@
       "server": "水帘洞",
       "status": "ok",
       "count": 24,
-      "latestBucket": "2026-12-04 17"
+      "latestBucket": "2026-12-04 18"
     },
     {
       "server": "白帝城",
@@ -35,7 +35,7 @@
       "server": "花果山",
       "status": "ok",
       "count": 24,
-      "latestBucket": "2026-12-04 17"
+      "latestBucket": "2026-12-04 18"
     },
     {
       "server": "女儿国",
@@ -46,13 +46,13 @@
       "server": "昆仑虚",
       "status": "ok",
       "count": 24,
-      "latestBucket": "2026-12-04 17"
+      "latestBucket": "2026-12-04 18"
     },
     {
       "server": "自在门",
       "status": "ok",
       "count": 24,
-      "latestBucket": "2026-12-04 17"
+      "latestBucket": "2026-12-04 18"
     }
   ]
 }
