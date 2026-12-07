@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-07T17:22:57.223Z",
-  "ok": 4,
+  "fetchedAt": "2026-12-07T18:23:00.155Z",
+  "ok": 5,
   "failed": 0,
-  "noData": 5,
+  "noData": 4,
   "servers": [
     {
       "server": "三清山",
       "status": "ok",
       "count": 24,
-      "latestBucket": "2026-12-08 00"
+      "latestBucket": "2026-12-08 01"
     },
     {
       "server": "云樱岛",
@@ -22,8 +22,9 @@
     },
     {
       "server": "水帘洞",
-      "status": "no_data",
-      "error": "接口返回空价格列表；保留历史数据，不标记为采集成功"
+      "status": "ok",
+      "count": 24,
+      "latestBucket": "2026-12-08 01"
     },
     {
       "server": "白帝城",
@@ -34,7 +35,7 @@
       "server": "花果山",
       "status": "ok",
       "count": 24,
-      "latestBucket": "2026-12-08 00"
+      "latestBucket": "2026-12-08 01"
     },
     {
       "server": "女儿国",
@@ -45,13 +46,13 @@
       "server": "昆仑虚",
       "status": "ok",
       "count": 24,
-      "latestBucket": "2026-12-08 00"
+      "latestBucket": "2026-12-08 01"
     },
     {
       "server": "自在门",
       "status": "ok",
       "count": 24,
-      "latestBucket": "2026-12-08 00"
+      "latestBucket": "2026-12-08 01"
     }
   ]
 }
