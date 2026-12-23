@@ -214,8 +214,9 @@ async function main() {
       results.push({ server: firstServer.name, status: e.code === 'NO_DATA' ? 'no_data' : 'failed', error: e.message });
       console.error(`[FAIL] ${firstServer.name}: ${e.message}`);
       await saveDebug(page, 'first-load-failed');
-      // 默认区服初始化失败时，整个区服列表可能尚未加载，停止本轮。
-      if (e.code !== 'NO_DATA') throw e;
+      // 人工验证必须停；普通超时不再拖垮整轮：先采其余服，末尾再单独重试本服一次。
+      // （此前三清山一超时其余 8 服全未采、整轮 exit 1 要手动补跑，12 月已多次。）
+      if (e.code === 'HUMAN_VERIFICATION_REQUIRED') throw e;
     }
 
     for (const server of SERVERS.slice(1)) {
@@ -240,6 +241,31 @@ async function main() {
         if (e.code === 'HUMAN_VERIFICATION_REQUIRED') throw e;
       }
     }
+
+    // 首服首采失败（非无数据）时，末尾按普通服的方式单独重试一次。
+    const firstResult = results.find(r => r.server === firstServer.name);
+    if (firstResult && firstResult.status === 'failed') {
+      try {
+        await page.waitForTimeout(1000);
+        const [priceResult, selectionResult] = await Promise.allSettled([
+          captureForCurrentSelection(page, responses, firstServer.specId),
+          selectServer(page, firstServer.name),
+        ]);
+        if (priceResult.status === 'rejected') throw priceResult.reason;
+        if (selectionResult.status === 'rejected') throw selectionResult.reason;
+        const prices = priceResult.value;
+        mergePrices(existing, firstServer, prices, fetchedAt);
+        fail--; ok++;
+        Object.assign(firstResult, { status: 'ok', count: prices.length, latestBucket: prices.at(-1).bucketStr });
+        delete firstResult.error;
+        console.log(`[OK] ${firstServer.name} (重试) 采集到 ${prices.length} 条`);
+      } catch (e) {
+        if (e.code === 'NO_DATA') { fail--; noData++; firstResult.status = 'no_data'; }
+        firstResult.error = e.message;
+        console.error(`[${e.code === 'NO_DATA' ? 'NO DATA' : 'FAIL'}] ${firstServer.name} (重试): ${e.message}`);
+        if (e.code === 'HUMAN_VERIFICATION_REQUIRED') throw e;
+      }
+    }
   } finally {
     await browser.close();
     // 包括中途失败：已验证的数据仍保存，并记录未采集的服，避免假成功。
@@ -253,8 +279,8 @@ async function main() {
 
   console.log(`完成. 成功 ${ok} 个服务器, 失败 ${fail} 个, 无数据 ${noData} 个.${ok > 0 ? ` 数据已写入 ${CSV_PATH}` : ' 未修改历史数据。'}`);
 
-  if (fail > 0 || ok === 0) {
-    process.exitCode = 1; // 任一服缺数都需要报告失败，成功的服仍落地。
+  if (ok < 5) {
+    process.exitCode = 1; // 成功不足 5 服才算本轮失败；部分成功（≥5 服）照常推送，失败服下一轮从历史回填（2026-12-23 用户批准）。
   }
 }
 
