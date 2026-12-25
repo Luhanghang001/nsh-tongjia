@@ -196,7 +196,20 @@ async function main() {
   const results = [];
 
   try {
-    const navigation = await page.goto(PAGE_URL, { waitUntil: 'domcontentloaded', timeout: 30000 });
+    // 进页面这一步单独重试：千岛页面导航 30 秒超时已多次整轮 exit 1（12-24 13:22、12-25 12:22/16:22），
+    // 而下一小时轮次通常自己就通、数据靠历史回填无缺口——当轮重试大概率直接采到，省掉手动补跑。
+    // 只重试导航超时/网络类错误；页面返回 HTTP >=400 照旧立即停，不连续重试（见下）。
+    let navigation = null;
+    for (let attempt = 1; ; attempt++) {
+      try {
+        navigation = await page.goto(PAGE_URL, { waitUntil: 'domcontentloaded', timeout: 30000 });
+        break;
+      } catch (e) {
+        if (attempt >= 3) throw e;
+        console.error(`[重试] 页面导航失败（第 ${attempt} 次）: ${e.message.split('\n')[0]}，5 秒后重试`);
+        await page.waitForTimeout(5000);
+      }
+    }
     if (navigation && navigation.status() >= 400) {
       throw new Error(`页面返回 HTTP ${navigation.status()}，停止本轮采集，不连续重试`);
     }
